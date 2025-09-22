@@ -1,0 +1,332 @@
+body{
+  background-color: hsl(0, 0%, 96%);
+  font-family: sans-serif;
+  display: grid;
+  place-items: center;
+  margin: 30px;
+}
+
+
+.grid-parent{
+  display: grid;
+  grid-template-columns: 24% 24% 24% 24%;
+  grid-template-rows:300px 300px;
+  grid-template-areas:"a a b e"  "c d d e" ;
+  gap: 12px;
+  line-height: 20px;
+}
+
+@mixin grid-items-style($a,$b,$c){
+ background-color:$a ;
+ border-radius: $b;
+ padding: $c;
+ overflow: hidden;
+ box-shadow: 3px 8px 20px #4C525C;
+}
+
+.one{
+  position: relative;
+  grid-area: a;
+  z-index: 2;
+  @include grid-items-style(#733FC8,8px,20px)
+}
+.two{
+  grid-area: b;
+  @include grid-items-style(#48546A, 8px,20px)
+}
+.three{
+  grid-area:c ;
+  @include grid-items-style(#FFFFFF, 8px,20px)
+}
+.fore{
+  grid-area: d;
+  @include grid-items-style(#191F2D ,8px,20px)
+}
+.five{
+  grid-area: e;
+  @include grid-items-style(#FFFFFF ,8px,20px)
+}
+
+@import 'variable';
+
+p{
+  font-size: $font-size-p;
+  color:$font-color-p;
+  font-weight: bold;
+}
+
+h3{
+  color: white;
+  line-height: 25px;
+}
+
+#colors,#colorss{
+  color: #4C525C;
+}
+#colorsss{
+  color: rgba(255,255,255, 0.8);
+}
+
+.three p {
+  color: #4C525C;
+}
+
+.five p{
+  color: #4C525C;
+}
+
+img{
+  border-radius: $border-radius;
+  float: left;
+  margin:30px;
+  width: 40px;
+  height: 40px;
+}
+b{
+  font-size: $font-size-b;
+}
+
+
+
+#qoute{
+  width: 130px;
+  height:150px;
+  position: absolute;
+  margin-top: -10px;
+  top: 0;
+  right: 0;
+  z-index: -1;
+}
+
+.mini-div{
+  margin-left: -30px;
+  width: 400px;
+  height: 40px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+// media-quaries-tablet
+
+@media (max-width:780px){
+  body{
+  background-color: hsl(0, 0%, 96%);
+  font-family: sans-serif;
+  display: grid;
+  place-items: center;
+  margin: 30px;
+}
+
+
+.grid-parent{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  line-height: 20px;
+}
+
+@mixin grid-items-style($a,$b,$c){
+ background-color:$a ;
+ border-radius: $b;
+ padding: $c;
+ overflow: hidden;
+ box-shadow: 3px 8px 20px #4C525C;
+}
+
+.one{
+  position: relative;
+  z-index: 2;
+  @include grid-items-style(#733FC8,8px,20px)
+}
+.two{
+
+  @include grid-items-style(#48546A, 8px,20px)
+}
+.three{
+  @include grid-items-style(#FFFFFF, 8px,20px)
+}
+.fore{
+  @include grid-items-style(#191F2D ,8px,20px)
+}
+.five{
+  @include grid-items-style(#FFFFFF ,8px,20px)
+}
+
+@import 'variable';
+
+p{
+  font-size: $font-size-p;
+  color:$font-color-p;
+  font-weight: bold;
+}
+
+h3{
+  color: white;
+  line-height: 25px;
+}
+
+#colors,#colorss{
+  color: #4C525C;
+}
+#colorsss{
+  color: rgba(255,255,255, 0.8);
+}
+
+.three p {
+  color: #4C525C;
+}
+
+.five p{
+  color: #4C525C;
+}
+
+img{
+  border-radius: $border-radius;
+  float: left;
+  margin:30px;
+  width: 40px;
+  height: 40px;
+}
+b{
+  font-size: $font-size-b;
+}
+
+
+
+#qoute{
+  width: 130px;
+  height:150px;
+  position: absolute;
+  margin-top: -10px;
+  top: 0;
+  right: 0;
+  z-index: -1;
+}
+
+.mini-div{
+  margin-left: -30px;
+  width: 400px;
+  height: 40px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+}
+
+
+
+// media-quaries-for-mobile
+
+@media (max-width:600px){
+  body{
+  background-color: hsl(0, 0%, 96%);
+  font-family: sans-serif;
+  display: grid;
+  place-items: center;
+  margin: 20px;
+}
+
+
+.grid-parent{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  line-height: 20px;
+}
+
+@mixin grid-items-style($a,$b,$c){
+ background-color:$a ;
+ border-radius: $b;
+ padding: $c;
+ overflow: hidden;
+ box-shadow: 3px 8px 20px #4C525C;
+}
+
+.one{
+  height: 500px;
+  position: relative;
+  z-index: 2;
+  @include grid-items-style(#733FC8,8px,20px)
+}
+.two{
+height: 340px;
+  @include grid-items-style(#48546A, 8px,20px)
+}
+.three{
+  height: 340px;
+  @include grid-items-style(#FFFFFF, 8px,20px)
+}
+.fore{
+  height: 340px;
+  @include grid-items-style(#191F2D ,8px,20px)
+}
+.five{
+  height: 500px;
+  @include grid-items-style(#FFFFFF ,8px,20px)
+}
+
+.grid-items{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center
+}
+
+
+
+
+
+@import 'variable';
+
+p{
+  font-size: $font-size-p;
+  color:$font-color-p;
+  font-weight: bold;
+}
+
+h3{
+  color: white;
+  line-height: 25px;
+}
+
+#colors,#colorss{
+  color: #4C525C;
+}
+#colorsss{
+  color: rgba(255,255,255, 0.8);
+}
+
+.three p {
+  color: #4C525C;
+}
+
+.five p{
+  color: #4C525C;
+}
+
+img{
+  border-radius: $border-radius;
+  float: left;
+  margin:30px;
+  width: 40px;
+  height: 40px;
+}
+b{
+  font-size: $font-size-b;
+}
+
+
+
+#qoute{
+visibility: hidden;
+}
+
+.mini-div{
+  width: 400px;
+  height: 40px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+}
